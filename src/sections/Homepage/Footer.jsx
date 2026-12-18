@@ -10,7 +10,7 @@ const Footer = () => {
         <div>
           <Link
             to="/"
-            className="flex items-center font-cooper text-3xl"
+            className="flex items-center font-headline brand-lettering text-3xl"
           >
             <span className="mr-2 text-3xl text-coral-red">
               <ion-icon name="logo-ionic"></ion-icon>
