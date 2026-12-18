@@ -1,36 +1,35 @@
-import foto from "../../assets/images/foto1.jpg";
+import foto from "../../assets/images/bild2.jpg";
 
 const AboutSection = () => {
   return (
     <div className="bg-dark-red padding ">
       <div
         id="about-us"
-        className="flex justify-between items-center overflow-x-hidden max-lg:flex-col gap-10 w-full"
+        className="flex w-full items-center justify-between gap-10 overflow-x-hidden max-md:flex-col md:gap-12"
         style={{ margin: 0 }}
       >
         <div className="flex flex-1 flex-col">
           <h2 className="font-palanquin text-4xl text-white capitalize font-bold lg:max-w-lg">
             Wer
-            <span className="text-coral-red"> Wir </span>
-            sind!
+            <span className="text-coral-red"> ich </span>
+            bin!
           </h2>
           <p className="mt-4 lg:max-w-lg info-text text-white">
-            Unser großes Interesse an antiken Gegenständen war schon immer unser
-            Hobby. Diese Leidenschaft haben wir schließlich zu unserem Beruf
-            gemacht. Antike Schätze sind mehr als nur Gegenstände. Die Besitzer
-            hängen mit viele Erinnerungen an ihnen und verbinden viele Emotionen
-            damit. Daher liegt es uns sehr am Herzen Ihnen auf eine mitfühlende
-            und respektvolle Art zu begegnen und Ihre Wünsche zu berücksichtigen.
-            Wenn wir bei Ihnen vorbei kommen, schauen wir uns alles genau an, um
-            Ihnen eine Beratung über den Wert dieses Gegenstandes zukommen zu
-            lassen.
+            Mein großes Interesse an antiken Gegenständen begann schon früh als
+            Hobby. Diese Leidenschaft habe ich schließlich zu meinem Beruf
+            gemacht. Antike Schätze sind für mich mehr als nur Gegenstände: Ihre
+            Besitzer verbinden damit Erinnerungen und persönliche Geschichten.
+            Deshalb ist es mir wichtig, Ihnen mit Verständnis und Respekt zu
+            begegnen und Ihre Wünsche zu berücksichtigen. Wenn ich Sie besuche,
+            schaue ich mir Ihre Stücke genau an und berate Sie persönlich über
+            deren Wert.
           </p>
         </div>
 
         <div className="flex-1 flex justify-center items-center transition-transform transform-gpu duration-700 hover:scale-90">
           <img
             src={foto}
-            alt="About"
+            alt="Schatzinsel - Kennenlernen"
             width={570}
             height={522}
             className="object-contain"

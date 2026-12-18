@@ -1,5 +1,4 @@
 import { Footer } from "../sections";
-import ContactForm from "../sections/Contact/contactform";
 import ContactHero from "../sections/Contact/contacthero2";
 import ContactSection from "../sections/Contact/contactsection";
 import Meta from "../components/meta";
@@ -17,9 +16,6 @@ const Kontakt = () => {
       </section>
       <section >
         <ContactSection/>
-      </section>
-      <section>
-        <ContactForm />
       </section>
       <section className="bg-gradient-to-r from-cyan-950 to-cyan-900 padding-x padding-t pb-8">
         <Footer />

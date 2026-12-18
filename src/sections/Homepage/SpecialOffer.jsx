@@ -1,14 +1,14 @@
-import bild2 from "../../assets/images/car.png";
+import bild2 from "../../assets/images/car3.jpg";
 import { Link } from "react-router-dom";
 
 const SpecialOffer = () => {
   return (
-    <div className="home-container bg-dark-red xl:padding-l wide:padding-r padding-b  flex flex-col lg:flex-row items-center ">
-      <section className="flex justify-wrap items-center max-xl:flex-col-reverse gap-10 max-container padding">
+    <div className="home-container flex flex-col items-center bg-dark-red md:flex-row">
+      <section className="max-container flex items-center justify-wrap gap-10 padding max-md:flex-col-reverse md:gap-12">
         <div className="flex-1">
           <img
             src={bild2}
-            alt="Schatzinsel Kontakt - Antikes Auto "
+            alt="Antikes Auto auf einer Straße"
             width={600}
             height={400}
             className="object-contain w-full duration-700 transition-transform transform-gpu hover:scale-110"

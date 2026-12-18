@@ -3,7 +3,7 @@ import foto from "../../assets/images/Ankauf-Beschreibung2.jpg";
 const SuperQuality = () => {
   return (
     <section className="padding bg-light-yellow">
-      <div className="max-container flex justify-between items-center max-lg:flex-col gap-10 w-full">
+      <div className="max-container flex w-full items-center justify-between gap-10 max-md:flex-col md:gap-12">
         <div className="flex-1 flex justify-center items-center">
           <img
             src={foto}

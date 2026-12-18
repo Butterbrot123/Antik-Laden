@@ -1,19 +1,19 @@
-import foto from "../../assets/images/foto1.jpg";
+import laden2 from "../../assets/images/laden2.jpg";
 
 const AboutSection2 = () => {
   return (
     <div className="bg-light-yellow padding ">
     <section
       id="about-us"
-      className="flex justify-between items-center padding max-lg:flex-col gap-10 w-full max-container"
+      className="max-container flex items-center justify-between gap-10 padding max-md:flex-col md:gap-12"
     >
-      <div className="flex-1 flex justify-center items-center  duration-700 transition-transform transform-gpu hover:scale-90">
+      <div className="flex flex-1 justify-center items-center duration-700 transition-transform transform-gpu hover:scale-105">
         <img
-          src={foto}
-          alt="Bild von Personal"
+          src={laden2}
+          alt="Innenansicht des Ladens - Bereich 2"
           width={570}
           height={522}
-          className="object-contain"
+          className="w-full max-w-xl rounded-2xl object-cover"
         />
       </div>
 

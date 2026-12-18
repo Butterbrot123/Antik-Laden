@@ -56,6 +56,35 @@
     @apply font-montserrat  text-lg leading-7;
   }
 
+  .hero-overlay {
+    @apply absolute inset-0 bg-cyan-950/60;
+  }
+
+  .hero-overlay-dark {
+    @apply absolute inset-0 bg-cyan-950/75;
+  }
+
+  .scroll-reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 700ms ease var(--reveal-delay, 0ms),
+      transform 700ms ease var(--reveal-delay, 0ms);
+  }
+
+  .scroll-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .scroll-reveal,
+    .scroll-reveal.is-visible {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+
   @layer utilities {
     .filter-grayscale {
       filter: grayscale(100%);

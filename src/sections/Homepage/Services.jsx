@@ -1,5 +1,6 @@
 import { services } from "../../constants";
 import ServiceCard from "../../components/ServiceCard";
+import ScrollReveal from "../../components/ScrollReveal";
 
 const Services = () => {
   return (
@@ -19,8 +20,10 @@ const Services = () => {
           </p>
         </div>
         <section className="max-container flex justify-center flex-wrap gap-9">
-          {services.map((service) => (
-            <ServiceCard key={service.label} {...service} />
+          {services.map((service, index) => (
+            <ScrollReveal key={service.label} delay={index * 100}>
+              <ServiceCard {...service} />
+            </ScrollReveal>
           ))}
         </section>
       </section>

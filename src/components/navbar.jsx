@@ -1,25 +1,29 @@
-import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { useState } from "react";
+import { Link, NavLink } from "react-router-dom";
 
 const Nav = () => {
-  let Links = [
+  const links = [
     { name: "Startseite", link: "/" },
     { name: "Über Uns", link: "/about" },
     { name: "Dienste", link: "/dienste" },
     { name: "Ankauf", link: "/ankauf" },
     { name: "Kontakt", link: "/kontakt" },
   ];
-  let [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(false);
 
   const closeNavbar = () => {
     setOpen(false);
   };
 
   return (
-    <div className='shadow-md w-full fixed top-0 left-0 z-10'>
-      <div className=' items-center justify-between bg-cyan-950 px-7 mx-auto  py-3 md:py-5 md:flex md:px-8'>
-        <Link to="/" className='font-bold text-2xl cursor-pointer flex items-center font-[montserrat] text-white'>
-          <span className='text-3xl text-coral-red mr-1 pt-2'>
+    <header className="fixed left-0 top-0 z-50 w-full border-b border-white/10 bg-cyan-950/95 shadow-xl backdrop-blur-md">
+      <div className="mx-auto flex max-w-[1440px] items-center justify-between px-4 py-4 sm:px-6 lg:px-10">
+        <Link
+          to="/"
+          onClick={closeNavbar}
+          className="flex items-center font-montserrat text-2xl font-bold tracking-tight text-white"
+        >
+          <span className="mr-2 text-3xl text-coral-red">
             <ion-icon name="logo-ionic"></ion-icon>
           </span>
           Schatzinsel
@@ -27,29 +31,44 @@ const Nav = () => {
 
         <div
           onClick={() => setOpen(!open)}
-          className='text-3xl absolute right-8 top-6 cursor-pointer md:hidden'
+          role="button"
+          tabIndex={0}
+          aria-label={open ? "Menü schließen" : "Menü öffnen"}
+          aria-expanded={open}
+          onKeyDown={(event) => {
+            if (event.key === "Enter" || event.key === " ") setOpen(!open);
+          }}
+          className="cursor-pointer text-3xl text-white lg:hidden"
         >
-          <ion-icon
-            name={open ? 'close' : 'menu'}
-            style={{ color: 'white' }}
-          ></ion-icon>
+          <ion-icon name={open ? "close" : "menu"}></ion-icon>
         </div>
 
         <ul
-          className={`md:flex md:items-center md:pb-0 pb-4 absolute md:static bg-cyan-950 md:z-auto z-[-1] left-0 w-full md:w-auto md:pl-0 pl-9 transition-all duration-500 ease-in ${
-            open ? 'top-20 ' : 'top-[-490px]'
+          className={`absolute left-0 top-full w-full border-t border-white/10 bg-cyan-950 px-4 py-5 transition-all duration-300 sm:px-6 lg:static lg:flex lg:w-auto lg:items-center lg:gap-2 lg:border-0 lg:bg-transparent lg:p-0 ${
+            open ? "translate-y-0 opacity-100" : "pointer-events-none -translate-y-3 opacity-0 lg:pointer-events-auto lg:translate-y-0 lg:opacity-100"
           }`}
         >
-          {Links.map((link) => (
-            <li key={link.name} className='md:ml-8 text-xl md:my-0 my-7'>
-              <Link to={link.link} className='text-coral-red hover:text-white duration-500' onClick={closeNavbar}>
+          {links.map((link) => (
+            <li key={link.name}>
+              <NavLink
+                to={link.link}
+                end={link.link === "/"}
+                onClick={closeNavbar}
+                className={({ isActive }) =>
+                  `block rounded-full px-4 py-2 font-montserrat text-base font-semibold transition-colors duration-300 ${
+                    isActive
+                      ? "bg-coral-red text-white"
+                      : "text-white/75 hover:bg-white/10 hover:text-white"
+                  }`
+                }
+              >
                 {link.name}
-              </Link>
+              </NavLink>
             </li>
           ))}
         </ul>
       </div>
-    </div>
+    </header>
   );
 };
 

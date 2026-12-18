@@ -8,6 +8,9 @@ const Dienste = lazy(() => import("./pages/Dienste.jsx"));
 const About = lazy(() => import("./pages/About.jsx"));
 const Ankauf = lazy(() => import("./pages/Ankauf"));
 const Kontakt = lazy(() => import("./pages/Kontakt"));
+const Impressum = lazy(() => import("./pages/Impressum"));
+const Datenschutz = lazy(() => import("./pages/Datenschutz"));
+const FAQ = lazy(() => import("./pages/FAQ"));
 const PopularProducts = lazy(() =>
   import("./sections/Homepage/PopularProducts")
 );
@@ -23,6 +26,9 @@ const App = () => {
       <Route path="/about" element={<About />} />
       <Route path="/ankauf" element={<Ankauf />} />
       <Route path="/kontakt" element={<Kontakt />} />
+      <Route path="/impressum" element={<Impressum />} />
+      <Route path="/datenschutz" element={<Datenschutz />} />
+      <Route path="/faq" element={<FAQ />} />
       <Route path="*" element={<NotFound />} />
       <Route
         path="/"

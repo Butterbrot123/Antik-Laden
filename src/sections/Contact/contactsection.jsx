@@ -1,65 +1,96 @@
-import { FaEnvelope, FaPhoneAlt, FaAddressCard } from 'react-icons/fa';
-import foto from "../../assets/images/kontakt.png";
+import {
+  FaClock,
+  FaEnvelope,
+  FaMapMarkerAlt,
+  FaMapMarkedAlt,
+  FaPhoneAlt,
+} from "react-icons/fa";
 
-const AboutSection = () => {
+const googleMapsUrl =
+  "https://www.google.com/maps/search/?api=1&query=Rathausstraße+3,+24960+Glücksburg";
+
+const ContactItem = ({ icon, title, children }) => (
+  <div className="flex gap-4 rounded-2xl bg-white/10 p-4">
+    <div className="mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-coral-red text-white">
+      {icon}
+    </div>
+    <div className="min-w-0">
+      <h3 className="font-montserrat font-semibold text-white">{title}</h3>
+      <div className="mt-1 break-words font-montserrat leading-7 text-white/85">{children}</div>
+    </div>
+  </div>
+);
+
+const ContactSection = () => {
   return (
-    <div className="bg-dark-red padding">
-      <div
-        id="about-us"
-        className="flex justify-between items-center overflow-x-hidden max-lg:flex-col gap-10 w-full"
-        style={{ margin: 0 }}
-      >
-        <div className="flex flex-1 flex-col text-white">
-          <h2 className="font-palanquin text-4xl capitalize font-bold lg:max-w-lg">
-            Wie Sie uns
-            <span className="text-coral-red"> Erreichen</span>
+    <section className="bg-dark-red padding">
+      <div className="max-container grid items-center gap-8 md:grid-cols-[1.1fr_0.9fr] md:gap-6 lg:gap-12">
+        <div>
+          <p className="font-montserrat font-semibold uppercase tracking-[0.2em] text-coral-red">
+            Kontakt
+          </p>
+          <h2 className="mt-3 font-palanquin text-4xl font-bold text-white md:text-5xl">
+            Wie Sie uns erreichen
           </h2>
-          <p className="mt-4 lg:max-w-lg info-text">
-            Für weitere Informationen oder Fragen erreichen Sie uns über:
+          <p className="mt-5 max-w-2xl info-text text-white/85">
+            Sie möchten Antiquitäten anbieten, eine Einschätzung erhalten oder
+            einen Besuch vereinbaren? Rufen Sie uns gerne an oder schreiben Sie
+            uns direkt.
           </p>
 
-          {/* Email */}
-          <div className="flex items-center mt-4">
-            <FaEnvelope className="mr-2" />
-            <span>andreasbrix@t-online.de</span>
+          <div className="mt-8 grid gap-4 lg:grid-cols-2">
+            <ContactItem icon={<FaPhoneAlt />} title="Telefon">
+              <a className="block whitespace-nowrap hover:text-coral-red" href="tel:+491621003000">
+                0162 1003000
+              </a>
+              <a className="block whitespace-nowrap hover:text-coral-red" href="tel:+494631444955">
+                04631 444955
+              </a>
+            </ContactItem>
+
+            <ContactItem icon={<FaEnvelope />} title="E-Mail">
+              <a className="break-words hover:text-coral-red" href="mailto:andreasbrix@t-online.de">
+                andreasbrix@t-online.de
+              </a>
+            </ContactItem>
+
+            <ContactItem icon={<FaMapMarkerAlt />} title="Adresse">
+              <address className="not-italic">
+                Rathausstraße 3<br />
+                24960 Glücksburg
+              </address>
+            </ContactItem>
+
+            <ContactItem icon={<FaClock />} title="Öffnungszeiten">
+              Montag: 9:00–20:00<br />
+              Donnerstag: 9:00–20:00<br />
+              Samstag: 9:00–15:00
+            </ContactItem>
           </div>
 
-          {/* Telefonnumre */}
-          <div className="flex items-center mt-2">
-            <FaPhoneAlt className="mr-2" />
-            <span>0162-1003000</span>
-          </div>
-          <div className="flex items-center mt-2">
-            <FaPhoneAlt className="mr-2" />
-            <span>04631-444955</span>
-          </div>
-
-          {/* Adresse */}
-          <div className="flex items-center mt-2">
-            <FaAddressCard className="mr-2" />
-            <span>Rathausstraße 3, 24960 Glücksburg, <br /> Deutschland</span>
-          </div>
-
-          {/* Åbningstider */}
-          <div className="flex items-center mt-2">
-            <FaPhoneAlt className="mr-2" />
-            <span>Montag: 9:00-20:00  <br /> Donnerstag: 9:00-20:00 <br /> Samstag: 9:00-15:00</span>
-          </div>
+          <a
+            href={googleMapsUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-8 inline-flex items-center gap-3 rounded-full bg-coral-red px-6 py-3 font-montserrat font-semibold text-white transition-colors hover:bg-white hover:text-dark-red"
+          >
+            <FaMapMarkedAlt />
+            Route in Google Maps öffnen
+          </a>
         </div>
 
-        {/* Billede */}
-        <div className="flex-1 flex justify-center items-center transition-transform transform-gpu duration-700 hover:scale-90">
-          <img
-            src={foto}
-            alt="About"
-            width={570}
-            height={522}
-            className="object-contain"
+        <div className="overflow-hidden rounded-3xl border-4 border-white/20 shadow-xl">
+          <iframe
+            title="Schatzinsel auf Google Maps"
+            src="https://www.google.com/maps?q=Rathausstraße+3,+24960+Glücksburg&output=embed"
+            className="h-[320px] w-full min-w-[280px] md:h-[360px] lg:h-[420px]"
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
           />
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 
-export default AboutSection;
+export default ContactSection;

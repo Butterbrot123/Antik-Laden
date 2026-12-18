@@ -1,14 +1,15 @@
-import heroImage from '../../assets/images/about-hero.jpg';
+import heroImage from '../../assets/images/laden1-sharp.png';
 
 const HeroSection = () => {
   return (
-    <section className="pt-20 sm:pt-36 w-full h-[860px] flex flex-col sm:flex-row justify-center min-h-screen items-center bg-cover relative overflow-hidden " style={{ backgroundImage: `url(${heroImage})`, margin: 0, padding: 0, backgroundPosition: 'top' }}>
-      <div className="w-full sm:w-1/2 lg:px-16 text-center animate-slide-in">
-        <h1 className="mt-2 font-palanquin text-8xl max-sm:text-[40px] max-sm:leading-[34px] font-bold text-white">
-          <span className="text-coral-red">Über Uns</span>
+    <section className="relative flex min-h-[520px] w-full items-center justify-center overflow-hidden bg-cover bg-center bg-no-repeat sm:min-h-[620px]" style={{ backgroundImage: `url(${heroImage})`, backgroundPosition: "center" }}>
+      <div className="hero-overlay-dark" />
+      <div className="relative z-10 w-full px-4 pt-16 text-center animate-slide-in sm:px-6 sm:pt-0">
+        <h1 className="mx-auto max-w-5xl break-words font-palanquin text-4xl font-bold leading-tight text-white sm:text-7xl lg:text-8xl">
+          <span className="text-coral-red">Persönlich für Sie da</span>
         </h1>
-        <p className="primary-text text-lg lg:text-xl mt-6 white-400 text-white">
-          Lernen sie uns kennen!
+        <p className="primary-text mx-auto mt-5 max-w-3xl text-base leading-7 text-white sm:mt-7 sm:text-2xl sm:leading-relaxed lg:text-3xl">
+          Lernen Sie Andreas Brix und seine Leidenschaft für Antiquitäten kennen.
         </p>
       </div>
     </section>

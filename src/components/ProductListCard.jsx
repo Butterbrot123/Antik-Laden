@@ -4,29 +4,27 @@ const ProductListCard = ({ imgURL, name, description }) => {
   const [isHovered, setIsHovered] = useState(false);
 
   return (
-    <div
-      className="flex flex-1 flex-col w-full max-sm:w-full padding-1 mb-9"
+    <article
+      className="group flex h-full flex-col overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-4 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:bg-white/10 hover:shadow-2xl sm:p-5"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >
       <img
         src={imgURL}
         alt={name}
-        className={`w-[280px] h-[280px] hover:scale-105 transition duration-500 cursor-pointer object-cover mx-auto text-center ${
+        className={`h-56 w-full rounded-2xl object-cover transition duration-500 group-hover:scale-[1.03] cursor-pointer sm:h-64 ${
           isHovered ? 'filter-none' : 'filter-grayscale'
         }`}
       />
 
-      <div className="mt-8 flex justify-start gap-2.5 text-center">
-        {/* Additional information can be added here if needed */}
-      </div>
-
-      <h3 className="mt-2 text-2xl leading-normal text-coral-red font-semibold font-palanquin text-center">
+      <h3 className="mt-5 text-center font-palanquin text-2xl font-semibold leading-tight text-coral-red">
         {name}
       </h3>
 
-      <p className="mt-2 text-sm text-light-yellow text-center">{description}</p>
-    </div>
+      <p className="mt-3 flex-1 text-center font-montserrat text-sm leading-6 text-light-yellow/80">
+        {description}
+      </p>
+    </article>
   );
 };
 

@@ -212,11 +212,10 @@ export const footerLinks = [
   {
     title: "Hilfe",
     links: [
-      { name: "über Uns", link: "/about" },
-      { name: "FAQs", link: "/" },
-      { name: "Wie wirkt es?", link: "/" },
-      { name: "Privacy policy", link: "/" },
-      { name: "Payment policy", link: "/" },
+      { name: "Über uns", link: "/about" },
+      { name: "Impressum", link: "/impressum" },
+      { name: "Datenschutz", link: "/datenschutz" },
+      { name: "FAQs", link: "/faq" },
     ],
   },
   {
