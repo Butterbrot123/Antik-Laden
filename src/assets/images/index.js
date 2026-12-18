@@ -27,10 +27,12 @@ import Schlesien from './schlesien.jpeg'
 import ostpreussen from './ostpreussen.jpeg'
 import postkartenalben from './postkartenalben.jpeg'
 import orden from './orden.jpeg'
+import ankaufBeschreibung from './Ankauf-Beschreibung.jpg'
 
 
 
 export {
+    ankaufBeschreibung,
     orden,
     schmuck,
     postkartenalben,

@@ -4,7 +4,6 @@ import heroImage from '../../assets/images/hero-ankauf.jpg';
 const HeroSection = () => {
   return (
     <section className="relative flex min-h-[520px] w-full items-center justify-center bg-cover bg-center sm:min-h-[620px]" style={{ backgroundImage: `url(${heroImage})` }}>
-      <div className="hero-overlay" />
       <div className="relative z-10 w-full px-4 pt-16 text-center animate-slide-in sm:px-6 sm:pt-0">
         <h1 className="mx-auto max-w-5xl break-words font-palanquin text-4xl font-bold leading-tight text-white sm:text-7xl lg:text-8xl">
           <span className="text-coral-red ">Wir kaufen Antiquitäten mit Geschichte</span>
