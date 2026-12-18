@@ -15,7 +15,7 @@ const ContactItem = ({ icon, title, children }) => (
       {icon}
     </div>
     <div className="min-w-0">
-      <h3 className="font-montserrat font-semibold text-white">{title}</h3>
+      <h3 className={title === "Öffnungszeiten" ? "font-handwritten-bold text-white" : "font-montserrat font-semibold text-white"}>{title}</h3>
       <div className="mt-1 break-words font-montserrat leading-7 text-white/85">{children}</div>
     </div>
   </div>
@@ -62,9 +62,11 @@ const ContactSection = () => {
             </ContactItem>
 
             <ContactItem icon={<FaClock />} title="Öffnungszeiten">
-              Montag: 9:00–20:00<br />
-              Donnerstag: 9:00–20:00<br />
-              Samstag: 9:00–15:00
+              <div className="font-handwritten">
+                Montag: 9:00–20:00<br />
+                Donnerstag: 9:00–20:00<br />
+                Samstag: 9:00–15:00
+              </div>
             </ContactItem>
           </div>
 

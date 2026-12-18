@@ -26,6 +26,19 @@
 }
 
 @layer utilities {
+
+  .font-handwritten {
+    font-family: "segoe-print", "Segoe Print", "Montserrat", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  .font-handwritten-bold {
+    font-family: "segoe-print", "Segoe Print", "Montserrat", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+  }
+
   .padding {
     @apply sm:px-16 px-8 sm:py-24 py-12;
   }

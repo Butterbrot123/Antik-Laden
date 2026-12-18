@@ -31,14 +31,14 @@ const Footer = () => {
 
         {footerLinks.slice(0, 2).map((section) => (
           <div key={section.title}>
-            <h4 className="mb-5 font-montserrat text-lg font-bold text-white">
+            <h4 className={section.title === "Öffnungszeiten" ? "mb-5 font-handwritten-bold text-lg text-white" : "mb-5 font-montserrat text-lg font-bold text-white"}>
               {section.title}
             </h4>
             <ul className="space-y-3">
               {section.links.map((link) => (
                 <li
                   key={link.name}
-                  className="font-montserrat text-sm leading-6 text-white/65 transition-colors hover:text-coral-red"
+                  className={section.title === "Öffnungszeiten" ? "font-handwritten text-base leading-7 text-white/80" : "font-montserrat text-sm leading-6 text-white/65 transition-colors hover:text-coral-red"}
                 >
                   {link.link ? <Link to={link.link}>{link.name}</Link> : link.name}
                 </li>

@@ -26,7 +26,7 @@ const Home = () => {
               <br />
             </span>
           </h1>
-          <p className="primary-text mt-5 max-w-2xl text-base leading-7 text-light-yellow sm:mt-7 sm:text-2xl sm:leading-relaxed lg:text-3xl">
+          <p className="font-handwritten primary-text mt-5 max-w-2xl text-base leading-7 text-light-yellow sm:mt-7 sm:text-2xl sm:leading-relaxed lg:text-3xl">
            Wir kaufen Ihre antiken Schätze und sind immer auf der Suche nach neuen Objekten!
           </p>
           <div className="mt-6 flex max-sm:justify-center items-center max-sm:w-ful">
