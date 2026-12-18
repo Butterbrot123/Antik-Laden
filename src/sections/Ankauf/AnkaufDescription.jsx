@@ -1,4 +1,4 @@
-import foto from "../../assets/images/Ankauf-Beschreibung2.jpg";
+import foto from "../../assets/images/Ankauf-beschreibung2.jpg";
 
 const SuperQuality = () => {
   return (
