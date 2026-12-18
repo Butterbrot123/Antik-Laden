@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import ScrollReveal from "../../components/ScrollReveal";
 import assessmentImage from "../../assets/images/antik.jpg";
-import householdImage from "../../assets/images/haushalstauflösung.jpg";
+import householdImage from "../../assets/images/haushalstauflösung.jpg";
 import searchImage from "../../assets/images/antik2.jpg";
 import consultationImage from "../../assets/images/123.jpg";
 
