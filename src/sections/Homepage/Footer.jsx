@@ -38,7 +38,7 @@ const Footer = () => {
               {section.links.map((link) => (
                 <li
                   key={link.name}
-                  className={section.title === "Öffnungszeiten" ? "font-handwritten text-base leading-7 text-white/80" : "font-montserrat text-sm leading-6 text-white/65 transition-colors hover:text-coral-red"}
+                  className="font-montserrat text-sm leading-6 text-white/65 transition-colors hover:text-coral-red"
                 >
                   {link.link ? <Link to={link.link}>{link.name}</Link> : link.name}
                 </li>
