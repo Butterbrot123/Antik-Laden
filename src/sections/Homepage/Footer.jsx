@@ -10,12 +10,9 @@ const Footer = () => {
         <div>
           <Link
             to="/"
-            className="flex items-center font-montserrat text-3xl font-bold"
+            className="font-brand text-[34px] leading-tight text-light-yellow"
           >
-            <span className="mr-2 text-3xl text-coral-red">
-              <ion-icon name="logo-ionic"></ion-icon>
-            </span>
-            Schatzinsel
+            Die Schatzinsel
           </Link>
           <p className="mt-5 max-w-sm font-montserrat leading-7 text-white/70">
             Wir kaufen antike Schätze und sind immer auf der Suche nach

@@ -1,54 +1,57 @@
-import { Link } from 'react-router-dom';
-import BannerImage from '../../assets/images/compass.png';
-import { useEffect } from 'react';
-import { Helmet } from 'react-helmet';
+import { Link } from "react-router-dom";
+import { Helmet } from "react-helmet";
+import { FaEnvelope, FaMapMarkerAlt, FaPhone } from "react-icons/fa";
+import shopImage from "../../assets/images/laden2.jpg";
 
-const Home = () => {
-  useEffect(() => {
-    const textSection = document.querySelector('.home-text-section');
-    textSection.classList.add('animate-slide-in');
-  }, []);
+const photoEmail = "mailto:andreasbrix@t-online.de?subject=Fotos%20zur%20Einsch%C3%A4tzung&body=Guten%20Tag%2C%0D%0A%0D%0Aich%20m%C3%B6chte%20Ihnen%20folgende%20St%C3%BCcke%20anbieten%3A%0D%0A%0D%0ABeschreibung%20und%20Zustand%3A%0D%0AMein%20Standort%3A%0D%0ATelefonnummer%20f%C3%BCr%20R%C3%BCckfragen%20(optional)%3A%0D%0A%0D%0AViele%20Gr%C3%BC%C3%9Fe";
 
-  return (
-    <div className="home-container flex min-h-screen flex-col items-center justify-center overflow-x-hidden bg-gradient-to-r from-cyan-950 via-cyan-900 to-cyan-950 px-4 py-4 md:flex-row md:px-8">
-      <Helmet>
-        <title>Willkommen zur Schatzinsel - Antike Schätze kaufen</title>
-        <meta
-          name="description"
-          content="Entdecken Sie antike Schätze und verkaufen Sie Ihre eigenen. Die Schatzinsel ist Ihr Experte für antike Objekte und Sammlerstücke."
-        />
-      </Helmet>
-      <div className="home-banner-container max-w-full text-center md:w-1/2 md:text-left lg:mt-16">
-        <div className="home-text-section p-8 animate-slide-in">
-          <h1 className="mt-2 font-palanquin text-4xl font-bold leading-tight text-dark-yellow sm:text-7xl lg:mt-8 lg:mb-4 lg:text-8xl">
-            <span className="md:pl-2 md:pr-2 block bg-gradient-to-r from-coral-red to-dark-red text-transparent bg-clip-text">
-              Willkommen zur Schatzinsel
-              <br />
-            </span>
-          </h1>
-          <p className="primary-text mt-5 max-w-2xl text-base leading-7 text-light-yellow sm:mt-7 sm:text-2xl sm:leading-relaxed lg:text-3xl">
-           Wir kaufen Ihre antiken Schätze und sind immer auf der Suche nach neuen Objekten!
-          </p>
-          <div className="mt-6 flex max-sm:justify-center items-center max-sm:w-ful">
-            <Link to="/kontakt">
-              <button className="secondary-button mt-6 flex justify-center items-center gap-2 px-7 py-4 border font-montserrat text-lg leading-none bg-dark-red text-white border-dark-red transform transition-transform hover:scale-105 hover:bg-yellow-600 hover:border-yellow-600 rounded-full">
-                Kontaktiere uns
-              </button>
-            </Link>
-          </div>
+const Home = () => (
+  <section className="bg-gradient-to-br from-cyan-950 via-cyan-900 to-cyan-950 px-5 pb-12 pt-28 sm:px-8 sm:pb-16 sm:pt-36 lg:px-12 lg:pb-20 lg:pt-40">
+    <Helmet>
+      <title>Antiquitäten verkaufen in Glücksburg | Schatzinsel</title>
+      <meta name="description" content="Antiquitäten, Schmuck, Münzen und Sammlungen verkaufen: Die Schatzinsel in Glücksburg berät Sie persönlich. Rufen Sie an oder senden Sie Fotos Ihrer Stücke." />
+    </Helmet>
+
+    <div className="mx-auto grid max-w-[1280px] items-center gap-10 lg:grid-cols-2 lg:gap-14">
+      <div className="min-w-0">
+        <p className="font-brand text-[36px] leading-tight text-light-yellow">Die Schatzinsel</p>
+        <p className="mt-2 font-montserrat text-sm font-semibold uppercase tracking-[0.14em] text-white/75">Antiquitäten · Glücksburg</p>
+        <h1 className="mt-4 break-words font-palanquin text-[36px] font-bold leading-[1.12] text-white sm:text-[48px] lg:text-[56px]">
+          Antiquitäten verkaufen in{" "}
+          <span className="text-amber-200">Glücksburg und Umgebung</span>
+        </h1>
+        <p className="mt-6 max-w-xl font-montserrat text-base leading-7 text-white/85 sm:text-lg sm:leading-8">
+          Ob Schmuck, Münzen, Postkarten oder eine ganze Sammlung: Wir beraten
+          Sie persönlich und besprechen mit Ihnen den möglichen Ankauf Ihrer Stücke.
+        </p>
+
+        <div className="mt-8 flex flex-col gap-3 sm:items-start">
+          <a href="tel:+491621003000" className="inline-flex min-h-[52px] w-full items-center justify-center gap-3 rounded-full bg-amber-200 px-6 py-4 font-montserrat text-base font-bold text-cyan-950 transition-colors hover:bg-amber-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-200 sm:w-auto">
+            <FaPhone aria-hidden="true" />
+            Jetzt anrufen
+          </a>
+          <a href={photoEmail} className="inline-flex min-h-[52px] w-full items-center justify-center gap-3 rounded-full border border-white/60 px-6 py-4 text-center font-montserrat text-base font-semibold leading-6 text-white transition-colors hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:w-auto">
+            <FaEnvelope className="shrink-0" aria-hidden="true" />
+            Fotos zur Einschätzung senden
+          </a>
         </div>
+        <p className="mt-3 max-w-md font-montserrat text-xs leading-5 text-white/75">
+          Öffnet Ihr E-Mail-Programm. Bitte fügen Sie die Fotos als Anhang hinzu.
+        </p>
+        <Link to="/kontakt" className="mt-6 inline-flex items-start gap-2 font-montserrat text-sm leading-6 text-light-yellow underline decoration-white/30 underline-offset-4 hover:text-white">
+          <FaMapMarkerAlt className="mt-1 shrink-0" aria-hidden="true" />
+          Rathausstraße 3 · 24960 Glücksburg
+        </Link>
       </div>
-      <div className="home-image-section mt-10 hidden md:mt-16 md:block md:w-1/2">
-        <img
-          src={BannerImage}
-          alt="Schatzinsel Home Banner - Antique Compass"
-          className="w-90 h-auto max-w-md mx-auto  transition-transform transform-gpu duration-700 hover:scale-110"
-          width="800"
-          height="533"
-        />
-      </div>
+
+      <figure className="min-w-0 overflow-hidden rounded-3xl border border-white/20 bg-cyan-950 shadow-2xl">
+        <img src={shopImage} alt="Die Ladenfront der Schatzinsel mit Schaufenster und Antiquitäten in der Rathausstraße 3 in Glücksburg" width="1200" height="900" fetchPriority="high" className="aspect-[4/3] w-full object-cover" />
+        <figcaption className="px-5 py-4 font-montserrat text-sm leading-6 text-white/85">
+          Antiquitäten mit Geschichte. Persönlich für Sie da in Glücksburg.
+        </figcaption>
+      </figure>
     </div>
-  );
-};
+  </section>
+);
 
 export default Home;
