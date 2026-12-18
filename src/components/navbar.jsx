@@ -21,7 +21,7 @@ const Nav = () => {
         <Link
           to="/"
           onClick={closeNavbar}
-          className="flex items-center font-montserrat text-2xl font-bold tracking-tight text-white"
+          className="flex items-center font-cooper text-2xl tracking-tight text-white"
         >
           <span className="mr-2 text-3xl text-coral-red">
             <ion-icon name="logo-ionic"></ion-icon>

@@ -108,3 +108,17 @@
     }
   }
 }
+
+/* Cooper's Black face is supplied at weight 400, including the italic face. */
+.font-palanquin,
+.font-cooper {
+  font-family: "cooper-black-std", "Palanquin", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.font-cooper-italic {
+  font-family: "cooper-black-std", "Palanquin", serif;
+  font-weight: 400;
+  font-style: italic;
+}
