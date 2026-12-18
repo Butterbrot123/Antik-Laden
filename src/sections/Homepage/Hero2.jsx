@@ -20,7 +20,7 @@ const Home = () => (
           Antiquitäten verkaufen in{" "}
           <span className="text-amber-200">Glücksburg und Umgebung</span>
         </h1>
-        <p className="mt-6 max-w-xl font-montserrat text-base leading-7 text-white/85 sm:text-lg sm:leading-8">
+        <p className="mt-6 max-w-xl font-montserrat text-base leading-7 text-white/90 sm:text-lg sm:leading-8">
           Ob Schmuck, Münzen, Postkarten oder eine ganze Sammlung: Wir beraten
           Sie persönlich und besprechen mit Ihnen den möglichen Ankauf Ihrer Stücke.
         </p>
@@ -46,7 +46,7 @@ const Home = () => (
 
       <figure className="min-w-0 overflow-hidden rounded-3xl border border-white/20 bg-cyan-950 shadow-2xl">
         <img src={shopImage} alt="Die Ladenfront der Schatzinsel mit Schaufenster und Antiquitäten in der Rathausstraße 3 in Glücksburg" width="1200" height="900" fetchPriority="high" className="aspect-[4/3] w-full object-cover" />
-        <figcaption className="px-5 py-4 font-montserrat text-sm leading-6 text-white/85">
+        <figcaption className="px-5 py-4 font-montserrat text-sm leading-6 text-white/90">
           Antiquitäten mit Geschichte. Persönlich für Sie da in Glücksburg.
         </figcaption>
       </figure>
