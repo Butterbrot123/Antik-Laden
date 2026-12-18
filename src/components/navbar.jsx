@@ -4,7 +4,7 @@ import { Link, NavLink } from "react-router-dom";
 const Nav = () => {
   const links = [
     { name: "Startseite", link: "/" },
-    { name: "Über uns", link: "/about" },
+    { name: "Über Uns", link: "/about" },
     { name: "Dienste", link: "/dienste" },
     { name: "Ankauf", link: "/ankauf" },
     { name: "Kontakt", link: "/kontakt" },
@@ -21,9 +21,12 @@ const Nav = () => {
         <Link
           to="/"
           onClick={closeNavbar}
-          className="font-brand whitespace-nowrap text-[30px] leading-tight text-light-yellow sm:text-[34px]"
+          className="flex items-center font-montserrat text-2xl font-bold tracking-tight text-white"
         >
-          Die Schatzinsel
+          <span className="mr-2 text-3xl text-coral-red">
+            <ion-icon name="logo-ionic"></ion-icon>
+          </span>
+          Schatzinsel
         </Link>
 
         <div

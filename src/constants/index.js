@@ -187,13 +187,13 @@ export const services = [
   },
   {
     imgURL: shieldTick,
-    label: "Transparent und fair",
+    label: "Transparant und Fair",
     subtext:
       "Bei uns steht Fairness an erster Stelle, während wir Ihren Ankaufsprozess so einfach und effizient wie möglich gestalten.",
   },
   {
     imgURL: support,
-    label: "Langjährige Erfahrung",
+    label: "Jahrelanger Erfahrung",
     subtext:
       "Mit unserer jahrelangen Erfahrung bieten wir bewährte Kompetenz und Expertise, um Ihre Bedürfnisse zuverlässig zu erfüllen.",
   },
