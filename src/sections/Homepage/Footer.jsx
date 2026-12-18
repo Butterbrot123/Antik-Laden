@@ -31,7 +31,7 @@ const Footer = () => {
 
         {footerLinks.slice(0, 2).map((section) => (
           <div key={section.title}>
-            <h4 className={section.title === "Öffnungszeiten" ? "mb-5 font-handwritten-bold text-lg text-white" : "mb-5 font-montserrat text-lg font-bold text-white"}>
+            <h4 className="mb-5 font-montserrat text-lg font-bold text-white">
               {section.title}
             </h4>
             <ul className="space-y-3">
