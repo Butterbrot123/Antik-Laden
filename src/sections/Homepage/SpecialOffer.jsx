@@ -23,16 +23,16 @@ const SpecialOffer = () => {
           </h2>
 
           <p className="mt-4 lg:max-w-lg info-text text-white">
-            Wir sind ständig weit über die Grenzen unseres Einzugsgebiets
-            Schleswig-Holstein unterwegs. Entweder auf Auktionen in 
-            Hamburg, Kiel, Eckernförde und Kiel oder auf der Suche nach
-            hochwertigen antiken Schätzen für unsere Kundschaft.
+            Von Glücksburg aus sind wir in ganz Schleswig-Holstein und darüber
+            hinaus unterwegs – auf Auktionen und auf der Suche nach besonderen
+            Antiquitäten. Wenn Sie antike Schätze oder einen Nachlass anbieten möchten,
+            sprechen Sie uns gerne an.
           </p>
           <div className="mt-11 flex flex-wrap gap-4">
             <div className="flex max-sm:justify-center items-center max-sm:w-full">
               <Link to="/kontakt">
                 <button className="secondary-button mt-6 flex justify-center items-center gap-2 px-7 py-4 border font-montserrat text-lg leading-none bg-coral-red text-white border-coral-red transform transition-transform hover:scale-105 hover:bg-yellow-600 rounded-full">
-                  Mehr Erfahren
+                  Kontakt aufnehmen
                 </button>
               </Link>
             </div>

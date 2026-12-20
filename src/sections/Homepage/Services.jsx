@@ -5,18 +5,15 @@ import ScrollReveal from "../../components/ScrollReveal";
 const Services = () => {
   return (
     <div className="bg-white  ">
-      <section id="products" className="max-container max-sm:mt-12 padding overflow-x-hidden">
+      <section id="services" className="max-container max-sm:mt-12 padding overflow-x-hidden">
         <div className="flex flex-col justify-start padding gap-5">
-          <h1 className="text-4xl text-black font-palanquin font-bold">
-            Woran sind wir
-            <span className="text-coral-red"> Interessiert </span> ?
-          </h1>
+          <h2 className="text-4xl text-black font-palanquin font-bold">
+            Ihr <span className="text-coral-red">Antiquitätenankauf</span> mit Erfahrung
+          </h2>
 
           <p className="lg:max-w-lg mt-2 font-montserrat text-slate-grey">
-            Unsere Leidenschaft gilt vor allem dem Ankauf von Postkarten, Orden,
-            alten Fotos und weiteren bezaubernden Schätzen. Darüber hinaus sind
-            wir stets auf der Suche nach anderen einzigartigen Fundstücken von
-            ästhetischem Wert.
+            Ob aus Glücksburg, der Region Flensburg oder von weiter her: Wir begleiten
+            Sie persönlich beim Verkauf Ihrer Antiquitäten und Sammlerstücke.
           </p>
         </div>
         <section className="max-container flex justify-center flex-wrap gap-9">

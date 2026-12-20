@@ -20,20 +20,18 @@ const PopularProducts = () => {
     <div className=" bg-dark-red" >
     <section id="products" className="max-container max-sm:mt-12 bg-dark-red  padding overflow-x-hidden">
       <div className="flex flex-col justify-start gap-5">
-        <h1 className="text-4xl text-white font-palanquin font-bold">
-          Woran sind wir 
-          <span className="text-coral-red"> Interessiert </span> ?
-        </h1>
+        <h2 className="text-4xl text-white font-palanquin font-bold">
+          Welche <span className="text-coral-red">Antiquitäten</span> kaufen wir an?
+        </h2>
         <p className="lg:max-w-lg mt-2 font-montserrat text-orange-50">
-          Unsere Leidenschaft gilt vor allem dem Ankauf von Postkarten, Orden,
-          alten Fotos und weiteren bezaubernden Schätzen. Darüber hinaus sind
-          wir stets auf der Suche nach anderen einzigartigen Fundstücken von
-          ästhetischem Wert.
+          Ob alte Postkarten, Orden, Fotoalben, Schmuck oder andere Sammlerstücke:
+          Wir interessieren uns für Gegenstände mit Geschichte. Auch vollständige
+          Sammlungen und Nachlässe sind bei uns willkommen.
         </p>
         <div className="flex max-sm:justify-center items-center max-sm:w-full">
-        <Link to="/Ankauf">
+        <Link to="/ankauf">
   <button className="secondary-button mt-6 flex justify-center items-center gap-2 px-7 py-4 border font-montserrat text-lg leading-none bg-coral-red text-white border-coral-red transform transition-transform hover:scale-105 hover:bg-yellow-600 rounded-full">
-    Erfahren Sie mehr 
+    Zum Antiquitätenankauf
   </button>
 </Link>
           </div>
