@@ -40,7 +40,7 @@ const Impressum = () => {
             <div className="mt-5 font-montserrat leading-8 text-slate-grey">
               Telefon: <a href="tel:+491621003000" className="hover:text-coral-red">0162 1003000</a>
               <br />
-              Telefon: <a href="tel:+494631444955" className="hover:text-coral-red">04631 444955</a>
+              Telefon: <a href="tel:+4946314449555" className="hover:text-coral-red">04631 4449555</a>
               <br />
               E-Mail: <a href="mailto:andreasbrix@t-online.de" className="hover:text-coral-red">andreasbrix@t-online.de</a>
             </div>

@@ -43,8 +43,8 @@ const ContactSection = () => {
               <a className="block whitespace-nowrap hover:text-coral-red" href="tel:+491621003000">
                 0162 1003000
               </a>
-              <a className="block whitespace-nowrap hover:text-coral-red" href="tel:+494631444955">
-                04631 444955
+              <a className="block whitespace-nowrap hover:text-coral-red" href="tel:+4946314449555">
+                04631 4449555
               </a>
             </ContactItem>
 

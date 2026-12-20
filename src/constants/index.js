@@ -224,7 +224,7 @@ export const footerLinks = [
       { name: "Rathausstraße 3" },
       { name: "24960 Glücksburg" },
       { name: "andreasbrix@t-online.de" },
-      { name: "0463-14449555" },
+      { name: "04631 4449555" },
       { name: "0162-1003000" },
     ],
   },
