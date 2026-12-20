@@ -76,6 +76,17 @@ const Impressum = () => {
               Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle
               teilzunehmen.
             </p>
+            <p className="mt-4 font-montserrat leading-8 text-slate-grey">
+              Allgemeine Informationen zur außergerichtlichen Verbraucherstreitbeilegung finden Sie bei der{" "}
+              <a
+                href="https://www.universalschlichtungsstelle.de/"
+                target="_blank"
+                rel="noreferrer"
+                className="text-coral-red underline hover:text-dark-red"
+              >
+                Universalschlichtungsstelle des Bundes
+              </a>.
+            </p>
           </section>
         </div>
       </main>
