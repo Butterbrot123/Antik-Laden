@@ -63,7 +63,7 @@ const Impressum = () => {
             <p className="mt-5 font-montserrat leading-8 text-slate-grey">
               Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG:
               <br />
-              DE00000000
+              DE235159299
             </p>
           </section>
 
